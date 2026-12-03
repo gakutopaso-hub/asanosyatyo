@@ -65,29 +65,29 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-03",
-  "label": "12/3（木）",
+  "date": "2026-12-04",
+  "label": "12/4（金）",
   "wake": "6:30",
   "updated": "前夜22:00作成",
-  "lead": "8:45〜19:45の長い勤務日。KPIはすき間で、夜は休む",
+  "lead": "19:30勤務→22時業務委託MTGで就寝23:50（20分オーバー）。⚠️週末の週次が入る枠なし",
   "must": [
     {
       "id": "kpi",
-      "label": "KPI 6枠（朝・昼・帰り・夜）",
-      "note": "昼はKPI→ごはん→KPI",
+      "label": "KPI 6枠（朝・昼・帰り道）",
+      "note": "21時までに終える",
       "when": "7:15"
     },
     {
-      "id": "job",
-      "label": "仕事 8:45〜19:45",
-      "note": "帰宅21:15ごろ",
-      "when": "8:45"
+      "id": "mtg",
+      "label": "22:00 業務委託MTG",
+      "note": "〜23:00",
+      "when": "22:00"
     },
     {
-      "id": "rest",
-      "label": "23:10 予祝→23:30就寝",
-      "note": "帰宅が遅いので夜は休む",
-      "when": "23:10"
+      "id": "post",
+      "label": "明日の投稿作成の準備",
+      "note": "通勤中にネタだけ決める",
+      "when": "7:45"
     }
   ],
   "timeline": [
@@ -101,52 +101,53 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "s": "07:45",
       "e": "08:45",
       "label": "通勤",
-      "task": "KPI②"
+      "task": "KPI②・投稿ネタ"
     },
     {
       "s": "08:45",
-      "e": "19:45",
+      "e": "19:30",
       "label": "仕事",
       "task": "昼KPI③→ごはん→④",
       "kind": "job"
     },
     {
-      "s": "19:45",
-      "e": "21:15",
+      "s": "19:30",
+      "e": "21:00",
       "label": "帰り道",
-      "task": "KPI⑤"
+      "task": "KPI⑤→休憩→⑥"
     },
     {
-      "s": "21:15",
-      "e": "22:45",
-      "label": "晩ごはん→お風呂",
+      "s": "21:00",
+      "e": "22:00",
+      "label": "晩ごはん",
       "task": ""
     },
     {
-      "s": "22:45",
-      "e": "23:30",
-      "label": "KPI⑥→自由",
-      "task": "23:10 予祝"
+      "s": "22:00",
+      "e": "23:50",
+      "label": "業務委託MTG→風呂",
+      "task": "23:30 予祝",
+      "kind": "must"
     }
   ],
   "deadlines": [
     {
-      "d": "12/4（金）",
-      "label": "22時 業務委託MTG",
-      "prep": "",
-      "days": 1
-    },
-    {
       "d": "12/5（土）",
       "label": "投稿提出・13時手術→17時engy",
       "prep": "9時から投稿作成",
+      "days": 1
+    },
+    {
+      "d": "12/6（日）11:30",
+      "label": "週次〆（脱疲労の日）",
+      "prep": "作る時間が未確保",
       "days": 2
     },
     {
       "d": "12/8（火）",
       "label": "7時上谷さん・21:30経営スクール",
-      "prep": "宿題の〆を確認",
-      "days": 5
+      "prep": "",
+      "days": 4
     }
   ],
   "decisions": [
@@ -156,7 +157,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/4（金）</b> 8:45〜19:30勤務→22時業務委託MTG"
+  "tomorrow": "<b>明後日 12/5（土）</b> 9時投稿作成→13時手術→17時engy"
 }
 </script>
 
