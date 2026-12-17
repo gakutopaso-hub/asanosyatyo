@@ -65,18 +65,12 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-17",
-  "label": "12/17（木）",
+  "date": "2026-12-18",
+  "label": "12/18（金）",
   "wake": "6:30",
   "updated": "前夜22:00作成",
-  "lead": "投稿予約の日。8:45〜19:45の長い勤務。⚠️12/20 心不全療養士試験と朝MTG3本が重複",
+  "lead": "8:45〜19:30勤務。夜は休む。⚠️12/20 心不全療養士試験と朝MTG3本・週次〆が重複",
   "must": [
-    {
-      "id": "rsv",
-      "label": "投稿予約",
-      "note": "朝の通勤中か昼休みに",
-      "when": "7:45"
-    },
     {
       "id": "kpi",
       "label": "KPI 6枠（朝・昼・帰り・夜）",
@@ -84,9 +78,15 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "when": "7:15"
     },
     {
+      "id": "exam",
+      "label": "12/20の試験時間を確認",
+      "note": "MTGを動かすか決める",
+      "when": "通勤中"
+    },
+    {
       "id": "rest",
       "label": "23:10 予祝→23:30就寝",
-      "note": "帰宅が遅いので夜は休む",
+      "note": "",
       "when": "23:10"
     }
   ],
@@ -101,30 +101,29 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "s": "07:45",
       "e": "08:45",
       "label": "通勤",
-      "task": "KPI②・投稿予約",
-      "kind": "must"
+      "task": "KPI②"
     },
     {
       "s": "08:45",
-      "e": "19:45",
+      "e": "19:30",
       "label": "仕事",
       "task": "昼KPI③→ごはん→④",
       "kind": "job"
     },
     {
-      "s": "19:45",
-      "e": "21:15",
+      "s": "19:30",
+      "e": "21:00",
       "label": "帰り道",
       "task": "KPI⑤"
     },
     {
-      "s": "21:15",
-      "e": "22:45",
+      "s": "21:00",
+      "e": "22:30",
       "label": "晩ごはん→お風呂",
       "task": ""
     },
     {
-      "s": "22:45",
+      "s": "22:30",
       "e": "23:30",
       "label": "KPI⑥→自由",
       "task": "23:10 予祝"
@@ -134,20 +133,20 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
     {
       "d": "12/19（土）",
       "label": "9時勤務・16時歯科",
-      "prep": "週次をここで",
-      "days": 2
+      "prep": "13〜16時に週次",
+      "days": 1
     },
     {
       "d": "12/20（日）",
       "label": "⚠️心不全療養士試験・朝MTG3本",
-      "prep": "どれを動かすか決める",
-      "days": 3
+      "prep": "どれを動かすか",
+      "days": 2
     },
     {
-      "d": "12/21（月）",
-      "label": "14:30勤務→22時メンターMTG",
+      "d": "12/25（金）",
+      "label": "投稿提出",
       "prep": "",
-      "days": 4
+      "days": 7
     }
   ],
   "decisions": [
@@ -157,7 +156,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/18（金）</b> 8:45〜19:30勤務"
+  "tomorrow": "<b>明後日 12/19（土）</b> 9時勤務→週次→16時歯科"
 }
 </script>
 
