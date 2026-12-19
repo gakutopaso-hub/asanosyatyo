@@ -65,90 +65,90 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-19",
-  "label": "12/19（土）",
-  "wake": "6:45",
+  "date": "2026-12-20",
+  "label": "12/20（日）",
+  "wake": "7:00",
   "updated": "前夜22:00作成",
-  "lead": "9〜13時勤務→週次提出→16時歯科。⚠️明日 心不全療養士試験と朝MTG3本が重複",
+  "lead": "⚠️心不全療養士試験の時間が未確認。朝MTG2本→11時堀さん。試験と重なるMTGは要調整",
   "must": [
     {
-      "id": "weekly",
-      "label": "週次報告を作って提出",
-      "note": "明日は〆11時・朝MTGと試験",
-      "when": "14:30"
-    },
-    {
-      "id": "dent",
-      "label": "16:00 吉田歯科",
-      "note": "〜16:30",
-      "when": "16:00"
-    },
-    {
       "id": "exam",
-      "label": "明日の試験の準備",
-      "note": "時間・持ち物・MTGの調整",
-      "when": "16:45"
+      "label": "心不全療養士試験",
+      "note": "時間が未確認・仮に13時〜で配置",
+      "when": "13:00"
+    },
+    {
+      "id": "left",
+      "label": "今日の残り：週次報告",
+      "note": "未提出なら〆11:00",
+      "when": "9:00"
+    },
+    {
+      "id": "mtg",
+      "label": "8:00/8:30/11:00 MTG",
+      "note": "おはよう→尾崎さん→堀さん",
+      "when": "8:00"
     }
   ],
   "timeline": [
     {
-      "s": "06:45",
-      "e": "08:00",
-      "label": "支度・朝食→KPI①",
-      "task": "出発準備"
+      "s": "07:00",
+      "e": "09:00",
+      "label": "支度・朝食→朝MTG2本",
+      "task": "8:00おはよう・8:30尾崎さん",
+      "kind": "must"
     },
     {
-      "s": "08:00",
+      "s": "09:00",
+      "e": "11:00",
+      "label": "KPI①→週次→KPI②",
+      "task": "未提出なら〆11:00"
+    },
+    {
+      "s": "11:00",
+      "e": "12:00",
+      "label": "堀さんMTG",
+      "task": "",
+      "kind": "must"
+    },
+    {
+      "s": "12:00",
       "e": "13:00",
-      "label": "通勤KPI②→仕事",
-      "task": "9:00〜13:00",
-      "kind": "job"
+      "label": "昼ごはん→KPI③",
+      "task": ""
     },
     {
       "s": "13:00",
-      "e": "15:30",
-      "label": "帰り道KPI③→昼→週次",
-      "task": "14:30 週次→提出",
+      "e": "18:30",
+      "label": "試験（仮）→KPI④",
+      "task": "時間を要確認",
       "kind": "must"
     },
     {
-      "s": "15:30",
-      "e": "16:45",
-      "label": "KPI④→歯科",
-      "task": "16:00〜16:30"
-    },
-    {
-      "s": "16:45",
-      "e": "20:00",
-      "label": "試験準備→晩ごはん",
-      "task": "19:30 KPI⑤",
-      "kind": "must"
-    },
-    {
-      "s": "20:00",
+      "s": "18:30",
       "e": "23:30",
-      "label": "風呂→持ち物→KPI⑥",
+      "label": "晩ごはん→KPI⑤→風呂→⑥",
       "task": "23:10 予祝"
     }
   ],
   "deadlines": [
     {
-      "d": "12/20（日）",
-      "label": "⚠️試験・8時/8:30/11時MTG・週次〆11時",
-      "prep": "MTGの調整を",
+      "d": "12/21（月）",
+      "label": "14:30勤務→22時メンターMTG",
+      "prep": "",
       "days": 1
     },
     {
       "d": "12/23（水）",
       "label": "22時 上谷さんMTG",
       "prep": "",
-      "days": 4
+      "days": 3
     },
     {
       "d": "12/25（金）",
       "label": "投稿提出",
-      "prep": "",
-      "days": 6
+      "prep": "週末までに作る",
+      "days": 5
     }
   ],
   "decisions": [
@@ -158,7 +158,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/20（日）</b> 心不全療養士試験"
+  "tomorrow": "<b>明後日 12/21（月）</b> 14:30勤務→22時メンターMTG"
 }
 </script>
 
