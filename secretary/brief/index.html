@@ -65,70 +65,69 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-21",
-  "label": "12/21（月）",
-  "wake": "7:30",
+  "date": "2026-12-22",
+  "label": "12/22（火）",
+  "wake": "6:30",
   "updated": "前夜22:00作成",
-  "lead": "午前に投稿づくり。14:30勤務→22時メンターMTGで就寝23:50。⚠️12/28 勤務と志飲みが重複",
+  "lead": "8:45〜17:30勤務。夜に投稿づくり（12/25提出）。⚠️12/28 勤務と志飲みが重複",
   "must": [
     {
-      "id": "rsv",
+      "id": "post",
       "label": "投稿づくり（12/25提出）",
-      "note": "午前に",
-      "when": "8:30"
+      "note": "夜に1時間",
+      "when": "20:15"
     },
     {
       "id": "kpi",
       "label": "KPI 6枠",
-      "note": "帰り道までに終える",
-      "when": "8:15"
+      "note": "22時までに終える",
+      "when": "7:15"
     },
     {
-      "id": "mtg",
-      "label": "22:00 メンターMTG",
-      "note": "〜23:00",
-      "when": "22:00"
+      "id": "rest",
+      "label": "23:10 予祝→23:30就寝",
+      "note": "",
+      "when": "23:10"
     }
   ],
   "timeline": [
     {
-      "s": "07:30",
-      "e": "09:30",
-      "label": "支度・朝食→KPI①→投稿づくり",
-      "task": "",
-      "kind": "must"
+      "s": "06:30",
+      "e": "07:45",
+      "label": "支度・朝食→KPI①",
+      "task": "出発準備"
     },
     {
-      "s": "09:30",
-      "e": "12:00",
-      "label": "KPI②→自由→KPI③",
-      "task": "11:30 KPI③"
+      "s": "07:45",
+      "e": "08:45",
+      "label": "通勤",
+      "task": "KPI②"
     },
     {
-      "s": "12:00",
-      "e": "13:30",
-      "label": "昼ごはん→KPI④→出発",
-      "task": ""
-    },
-    {
-      "s": "13:30",
-      "e": "19:30",
-      "label": "通勤KPI⑤→仕事",
-      "task": "14:30〜19:30",
+      "s": "08:45",
+      "e": "17:30",
+      "label": "仕事",
+      "task": "昼休みKPI③",
       "kind": "job"
     },
     {
-      "s": "19:30",
-      "e": "22:00",
-      "label": "帰り道KPI⑥→晩ごはん",
+      "s": "17:30",
+      "e": "20:00",
+      "label": "帰り道KPI④→晩ごはん",
       "task": ""
     },
     {
-      "s": "22:00",
-      "e": "23:50",
-      "label": "メンターMTG→風呂",
-      "task": "23:30 予祝",
+      "s": "20:00",
+      "e": "22:00",
+      "label": "KPI⑤→投稿づくり→風呂",
+      "task": "21:45 KPI⑥",
       "kind": "must"
+    },
+    {
+      "s": "22:00",
+      "e": "23:30",
+      "label": "自由時間",
+      "task": "23:10 予祝"
     }
   ],
   "deadlines": [
@@ -136,19 +135,19 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "d": "12/23（水）",
       "label": "22時 上谷さんMTG",
       "prep": "",
-      "days": 2
+      "days": 1
     },
     {
       "d": "12/25（金）",
       "label": "投稿提出",
-      "prep": "今日作る",
-      "days": 4
+      "prep": "今夜と明日で作る",
+      "days": 3
     },
     {
       "d": "12/28（月）",
       "label": "⚠️14:30勤務と18:30志飲みが重複",
       "prep": "どちらか調整",
-      "days": 7
+      "days": 6
     }
   ],
   "decisions": [
@@ -158,7 +157,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/22（火）</b> 8:45〜17:30勤務"
+  "tomorrow": "<b>明後日 12/23（水）</b> 8:45勤務→22時上谷さんMTG"
 }
 </script>
 
