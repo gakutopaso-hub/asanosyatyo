@@ -65,29 +65,29 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-22",
-  "label": "12/22（火）",
+  "date": "2026-12-23",
+  "label": "12/23（水）",
   "wake": "6:30",
   "updated": "前夜22:00作成",
-  "lead": "8:45〜17:30勤務。夜に投稿づくり（12/25提出）。⚠️12/28 勤務と志飲みが重複",
+  "lead": "8:45勤務→夜に投稿の仕上げ→22時上谷さん（30分）。⚠️12/28 勤務と志飲みが重複",
   "must": [
     {
       "id": "post",
-      "label": "投稿づくり（12/25提出）",
-      "note": "夜に1時間",
+      "label": "投稿の仕上げ（12/25提出）",
+      "note": "20:15〜21:00",
       "when": "20:15"
+    },
+    {
+      "id": "mtg",
+      "label": "22:00 上谷さんMTG",
+      "note": "〜22:30",
+      "when": "22:00"
     },
     {
       "id": "kpi",
       "label": "KPI 6枠",
       "note": "22時までに終える",
       "when": "7:15"
-    },
-    {
-      "id": "rest",
-      "label": "23:10 予祝→23:30就寝",
-      "note": "",
-      "when": "23:10"
     }
   ],
   "timeline": [
@@ -119,35 +119,36 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
     {
       "s": "20:00",
       "e": "22:00",
-      "label": "KPI⑤→投稿づくり→風呂",
-      "task": "21:45 KPI⑥",
+      "label": "KPI⑤→投稿仕上げ→風呂",
+      "task": "21:30 KPI⑥",
       "kind": "must"
     },
     {
       "s": "22:00",
       "e": "23:30",
-      "label": "自由時間",
-      "task": "23:10 予祝"
+      "label": "上谷さんMTG→自由",
+      "task": "23:10 予祝",
+      "kind": "must"
     }
   ],
   "deadlines": [
     {
-      "d": "12/23（水）",
-      "label": "22時 上谷さんMTG",
-      "prep": "",
-      "days": 1
-    },
-    {
       "d": "12/25（金）",
       "label": "投稿提出",
-      "prep": "今夜と明日で作る",
-      "days": 3
+      "prep": "今夜仕上げ",
+      "days": 2
+    },
+    {
+      "d": "12/27（日）11:30",
+      "label": "週次〆・投稿予約",
+      "prep": "土曜に週次",
+      "days": 4
     },
     {
       "d": "12/28（月）",
       "label": "⚠️14:30勤務と18:30志飲みが重複",
       "prep": "どちらか調整",
-      "days": 6
+      "days": 5
     }
   ],
   "decisions": [
@@ -157,7 +158,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/23（水）</b> 8:45勤務→22時上谷さんMTG"
+  "tomorrow": "<b>明後日 12/24（木）</b> 8:45〜19:45勤務"
 }
 </script>
 
