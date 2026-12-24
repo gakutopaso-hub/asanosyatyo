@@ -65,83 +65,83 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-24",
-  "label": "12/24（木）",
+  "date": "2026-12-25",
+  "label": "12/25（金）",
   "wake": "6:30",
   "updated": "前夜22:00作成",
-  "lead": "8:45〜19:45勤務。夜は投稿の最終確認（明日提出）。⚠️12/28 勤務と志飲みが重複",
+  "lead": "朝いちで投稿提出→8:45〜19:30勤務。⚠️12/28 勤務と志飲みが重複",
   "must": [
     {
       "id": "post",
-      "label": "投稿の最終確認（12/25提出）",
-      "note": "23:00〜23:10",
-      "when": "23:00"
+      "label": "投稿提出（今日〆）",
+      "note": "朝7:15に送る",
+      "when": "7:15"
     },
     {
       "id": "kpi",
       "label": "KPI 6枠",
-      "note": "昼休みに2枠",
-      "when": "7:15"
+      "note": "夜は間にFB挟む",
+      "when": "7:45"
     }
   ],
   "timeline": [
     {
       "s": "06:30",
       "e": "07:45",
-      "label": "支度・朝食→KPI①",
-      "task": "出発準備"
+      "label": "支度・朝食→投稿提出",
+      "task": "出発準備",
+      "kind": "must"
     },
     {
       "s": "07:45",
       "e": "08:45",
       "label": "通勤",
-      "task": "KPI②"
+      "task": "KPI①"
     },
     {
       "s": "08:45",
-      "e": "19:45",
+      "e": "19:30",
       "label": "仕事",
-      "task": "昼: KPI③→ごはん→KPI④",
+      "task": "昼: KPI②→ごはん→KPI③",
       "kind": "job"
     },
     {
-      "s": "19:45",
-      "e": "21:15",
+      "s": "19:30",
+      "e": "21:00",
       "label": "帰り道",
-      "task": "KPI⑤"
+      "task": "KPI④"
     },
     {
-      "s": "21:15",
-      "e": "22:45",
+      "s": "21:00",
+      "e": "22:30",
       "label": "晩ごはん→お風呂",
       "task": ""
     },
     {
-      "s": "22:45",
+      "s": "22:30",
       "e": "23:30",
-      "label": "KPI⑥→投稿確認→予祝",
-      "task": "23:10 予祝",
-      "kind": "must"
+      "label": "KPI⑤→FB→KPI⑥",
+      "task": "23:10 予祝"
     }
   ],
   "deadlines": [
     {
       "d": "12/25（金）",
       "label": "投稿提出",
-      "prep": "今夜最終確認",
-      "days": 1
+      "prep": "朝に送る",
+      "days": 0
     },
     {
       "d": "12/27（日）11:30",
       "label": "週次〆・投稿予約",
       "prep": "土曜に週次",
-      "days": 3
+      "days": 2
     },
     {
       "d": "12/28（月）",
       "label": "⚠️14:30勤務と18:30志飲みが重複",
       "prep": "どちらか調整",
-      "days": 4
+      "days": 3
     }
   ],
   "decisions": [
@@ -151,7 +151,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/25（金）</b> 投稿提出・8:45〜19:30勤務"
+  "tomorrow": "<b>明後日 12/26（土）</b> 10:30吉田歯科・11:45歯医者"
 }
 </script>
 
