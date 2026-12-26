@@ -65,28 +65,28 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
 <!-- 秘書が毎朝この JSON だけを書き換える -->
 <script id="brief" type="application/json">
 {
-  "date": "2026-12-26",
-  "label": "12/26（土）",
+  "date": "2026-12-27",
+  "label": "12/27（日）",
   "wake": "7:00",
   "updated": "前夜22:00作成",
-  "lead": "午前に週次報告の文章→10:30吉田歯科・11:45歯医者。⚠️12/28 勤務と志飲みが重複",
+  "lead": "午前に週次提出（11:30〆）と投稿予約→夜20:00しょうや聚楽第。⚠️12/28 勤務と志飲みが重複",
   "must": [
     {
       "id": "weekly",
-      "label": "週次報告の文章を仕上げる",
-      "note": "明日11:30〆",
+      "label": "週次報告 スクショ貼付→提出",
+      "note": "11:30〆",
       "when": "8:15"
     },
     {
-      "id": "dent",
-      "label": "10:30吉田歯科／11:45歯医者",
-      "note": "〜12:45",
-      "when": "10:30"
+      "id": "post",
+      "label": "投稿予約",
+      "note": "9:45〜",
+      "when": "9:45"
     },
     {
       "id": "kpi",
       "label": "KPI 6枠",
-      "note": "午後は休息しつつ",
+      "note": "出かける前に終える",
       "when": "8:00"
     }
   ],
@@ -99,55 +99,55 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
     },
     {
       "s": "08:15",
-      "e": "10:00",
-      "label": "週次報告の文章",
-      "task": "KPI②→出発準備",
+      "e": "11:00",
+      "label": "週次提出→KPI②→投稿予約",
+      "task": "11:30〆",
       "kind": "must"
     },
     {
-      "s": "10:30",
-      "e": "12:45",
-      "label": "吉田歯科→歯医者",
-      "task": "合間にKPI③",
-      "kind": "must"
-    },
-    {
-      "s": "12:45",
-      "e": "19:00",
-      "label": "昼ごはん→休息",
-      "task": "14時KPI④・16時KPI⑤"
-    },
-    {
-      "s": "19:00",
-      "e": "21:00",
-      "label": "晩ごはん→お風呂",
+      "s": "11:00",
+      "e": "14:00",
+      "label": "KPI③→昼ごはん→休息",
       "task": ""
     },
     {
-      "s": "21:00",
-      "e": "23:30",
-      "label": "KPI⑥→自由",
-      "task": "23:10 予祝"
+      "s": "14:00",
+      "e": "17:30",
+      "label": "休日タイム",
+      "task": "14時KPI④・16時KPI⑤"
+    },
+    {
+      "s": "17:30",
+      "e": "19:30",
+      "label": "お風呂→KPI⑥→出発準備",
+      "task": ""
+    },
+    {
+      "s": "20:00",
+      "e": "22:00",
+      "label": "しょうや聚楽第",
+      "task": "帰宅後23:10予祝",
+      "kind": "must"
     }
   ],
   "deadlines": [
     {
       "d": "12/27（日）11:30",
-      "label": "週次〆（スクショ貼付）・投稿予約",
-      "prep": "文章は今日",
-      "days": 1
-    },
-    {
-      "d": "12/27（日）20:00",
-      "label": "しょうや聚楽第",
-      "prep": "〜22:00",
-      "days": 1
+      "label": "週次〆・投稿予約",
+      "prep": "午前に",
+      "days": 0
     },
     {
       "d": "12/28（月）",
       "label": "⚠️14:30勤務と18:30志飲みが重複",
       "prep": "どちらか調整",
-      "days": 2
+      "days": 1
+    },
+    {
+      "d": "1/1（金）",
+      "label": "月次報告（12月分）",
+      "prep": "年末に準備",
+      "days": 5
     }
   ],
   "decisions": [
@@ -157,7 +157,7 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px
       "mins": 2
     }
   ],
-  "tomorrow": "<b>明後日 12/27（日）</b> 11:30週次〆・20:00しょうや聚楽第"
+  "tomorrow": "<b>明後日 12/28（月）</b> 14:30勤務／18:30志飲み（重複）"
 }
 </script>
 
